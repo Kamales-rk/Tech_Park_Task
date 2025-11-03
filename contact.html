@@ -1,0 +1,101 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact PAge</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+     <nav class="nav"><h1 class="logo">
+       Tech Park
+      </h1>
+    <ul>
+      
+      <li class="nav-link active" data-section="home"><a href="index.html">Home</a></li>
+      <li class="nav-link" data-section="services" ><a href="services.html">Services</a></li>
+      <li class="nav-link" data-section="contact"><a href="contact.html">Contact</a></li>
+      <li>
+        <button class="toggle-btn" id="themeToggle">🌙</button>
+      </li>
+    </ul>
+  </nav>
+
+  <div class="hamburger" id="hamburger">☰</div>
+  <div class="sidebar" id="sidebar">
+    <ul>
+      <li class="sidebar-header"><span id="closeSidebar">×</span></li>
+      <li class="nav-link" data-section="home"><a href="index.html">Home</a></li>
+      <li class="nav-link" data-section="services"><a href="services.html">Services</a></li>
+      <li class="nav-link" data-section="contact"><a href="contact.html">Contact</a></li>
+      <li>
+        <button class="toggle-btn" id="sidebarThemeToggle">🌙</button>
+      </li>
+    </ul>
+  </div>
+
+  <div class="contacts-container">
+  <div class="contact-person">
+    <h4>Contact Person:</h4>
+    <img src="person.png" alt="">
+    <p>Jane Doe</p>
+    <p>Email: jane.doe@techpark.com</p>
+    <p>Phone: +1 123 456 7890</p>
+  </div>
+
+  <div class="contact-person">
+    <h4>Contact Person:</h4>
+    <img src="person.png" alt="">
+    <p>Dr. Alex Smith</p>
+    <p>Email: alex.smith@techpark.com</p>
+    <p>Phone: +1 987 654 3210</p>
+  </div>
+
+  <div class="contact-person">
+    <h4>Contact Person:</h4>
+    <img src="person.png" alt="">
+    <p>Michael Lee</p>
+    <p>Email: michael.lee@techpark.com</p>
+    <p>Phone: +1 555 123 4567</p>
+  </div>
+</div>
+
+
+  <footer id="contact">
+    <div class="social-icons">
+      <a href="#"><img src="linkedin.png" width="50" height="50"></a>
+      <a href="#"><img src="youtube.png" width="50" height="50"></a>
+      <a href="#"><img src="facebook.png" width="50" height="50"></a>
+      <a href="#"><img src="instagram.png" width="50" height="50"></a>
+    </div>
+    <p>© 2025 Tech Park. All rights reserved.</p>
+  </footer>
+
+  <script>
+   
+    const themeToggle = document.getElementById('themeToggle');
+    themeToggle.addEventListener('click', () => {
+      document.body.classList.toggle('dark');
+      themeToggle.textContent = document.body.classList.contains('dark') ? '☀️' : '🌙';
+    });
+
+    const hamburger = document.getElementById('hamburger');
+    const sidebar = document.getElementById('sidebar');
+    const closeSidebar = document.getElementById('closeSidebar');
+    const sidebarThemeToggle = document.getElementById('sidebarThemeToggle');
+
+    hamburger.addEventListener('click', () => {
+      sidebar.classList.add('show');
+    });
+
+    closeSidebar.addEventListener('click', () => {
+      sidebar.classList.remove('show');
+    });
+
+  
+    sidebarThemeToggle.addEventListener('click', () => {
+      document.body.classList.toggle('dark');
+      sidebarThemeToggle.textContent = document.body.classList.contains('dark') ? '☀️' : '🌙';
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Page</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+     <nav class="nav"><h1 class="logo">
+       Tech Park
+      </h1>
+    <ul>
+      
+      <li class="nav-link active" data-section="home"><a href="index.html">Home</a></li>
+      <li class="nav-link" data-section="services" ><a href="services.html">Services</a></li>
+      <li class="nav-link" data-section="contact"><a href="contact.html">Contact</a></li>
+      <li>
+        <button class="toggle-btn" id="themeToggle">🌙</button>
+      </li>
+    </ul>
+  </nav>
+
+  <div class="hamburger" id="hamburger">☰</div>
+  <div class="sidebar" id="sidebar">
+    <ul>
+      <li class="sidebar-header"><span id="closeSidebar">×</span></li>
+      <li class="nav-link" data-section="home"><a href="index.html">Home</a></li>
+      <li class="nav-link" data-section="services"><a href="services.html">Services</a></li>
+      <li class="nav-link" data-section="contact"><a href="contact.html">Contact</a></li>
+      <li>
+        <button class="toggle-btn" id="sidebarThemeToggle">🌙</button>
+      </li>
+    </ul>
+  </div>
+    <section id="services" class="all_card">
+    <div class="service-card">
+       
+      <h3 class="service-title">Smart Office & Working Spaces  </h3>
+       <img src="space.jpg" alt=""  width="256px" height="148px">
+      <p class="service-description">Smart Office Spaces offer fully equipped, flexible workspaces designed to meet the needs of modern professionals. With high-speed fiber connectivity and ergonomic setups, these offices ensure productivity and seamless collaboration. Whether you’re a startup, freelancer, or growing team, the spaces are adaptable to suit every requirement. Combining comfort, innovation, and efficiency, they create an environment where work feels effortless and inspiring.</p>
+    </div>
+
+    <div class="service-card">
+        
+      <h3 class="service-title">Innovation Labs & R&D Facilities</h3>
+      <img src="lab.jpg" alt="" width="256px" height="148px">
+      <p class="service-description">Innovation Labs & R&D Facilities provide access to cutting-edge research environments, including AI and ML labs, designed to accelerate technological breakthroughs. Equipped with state-of-the-art tools and resources, they enable teams to prototype, test, and scale innovative solutions efficiently. These spaces foster collaboration among researchers, engineers, and innovators, driving creative problem-solving.</p>
+    </div>
+
+    <div class="service-card">
+        
+      <h3 class="service-title">Community & Networking Programs</h3>
+      <img src="comm.jpg" alt=""  width="256px" height="148px">
+      <p class="service-description">Community & Networking Programs offer opportunities to connect with like-minded professionals through exclusive tech meetups, founder roundtables, and investor pitch events. These programs foster meaningful relationships, knowledge sharing, and collaboration across industries.</p>
+    </div>
+  </section>
+  <footer id="contact">
+    <div class="social-icons">
+      <a href="#"><img src="linkedin.png" width="50" height="50"></a>
+      <a href="#"><img src="youtube.png" width="50" height="50"></a>
+      <a href="#"><img src="facebook.png" width="50" height="50"></a>
+      <a href="#"><img src="instagram.png" width="50" height="50"></a>
+    </div>
+    <p>© 2025 Tech Park. All rights reserved.</p>
+  </footer>
+
+  <script>
+   
+    const themeToggle = document.getElementById('themeToggle');
+    themeToggle.addEventListener('click', () => {
+      document.body.classList.toggle('dark');
+      themeToggle.textContent = document.body.classList.contains('dark') ? '☀️' : '🌙';
+    });
+
+    const hamburger = document.getElementById('hamburger');
+    const sidebar = document.getElementById('sidebar');
+    const closeSidebar = document.getElementById('closeSidebar');
+    const sidebarThemeToggle = document.getElementById('sidebarThemeToggle');
+
+    hamburger.addEventListener('click', () => {
+      sidebar.classList.add('show');
+    });
+
+    closeSidebar.addEventListener('click', () => {
+      sidebar.classList.remove('show');
+    });
+
+  
+    sidebarThemeToggle.addEventListener('click', () => {
+      document.body.classList.toggle('dark');
+      sidebarThemeToggle.textContent = document.body.classList.contains('dark') ? '☀️' : '🌙';
+    });
+  </script>
+</body>
+</html>
